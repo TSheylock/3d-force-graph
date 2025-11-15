@@ -49,9 +49,9 @@
   "dependencies": {
     "accessor-fn": "1",
     "kapsule": "^1.16",
-    "three": ">=0.118 <1",
-    "three-forcegraph": "1",
-    "three-render-objects": "^1.35"
+    "three": "^0.170.0",
+    "three-forcegraph": "^1.42.2",
+    "three-render-objects": "^1.35.0"
   },
   "devDependencies": {
     "@babel/core": "^7.28.0",
