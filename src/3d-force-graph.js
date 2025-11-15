@@ -137,6 +137,8 @@ export default Kapsule({
     onLinkHover: { triggerUpdate: false },
     onBackgroundClick: { triggerUpdate: false },
     onBackgroundRightClick: { triggerUpdate: false },
+    enableZoomOnClick: { default: false, triggerUpdate: false },
+    zoomOnClickFactor: { default: 1.2, triggerUpdate: false },
     ...linkedFGProps,
     ...linkedRenderObjsProps
   },
