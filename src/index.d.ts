@@ -21,6 +21,12 @@ type ExcludedInnerProps = 'onLoading' | 'onFinishLoading' | 'onUpdate' | 'onFini
 interface ForceGraph3DGenericInstance<ChainableInstance, N extends NodeObject = NodeObject, L extends LinkObject<N> = LinkObject<N>>
   extends Omit<ThreeForceGraphGeneric<ChainableInstance, N, L>, ExcludedInnerProps> {
 
+  // Additional methods from linked props
+  graphData(): { nodes: N[], links: L[] };
+  graphData(data: { nodes: N[], links: L[] }): ChainableInstance;
+  warmupTicks(): number;
+  warmupTicks(ticks: number): ChainableInstance;
+
   _destructor(): void;
 
   // Container layout
