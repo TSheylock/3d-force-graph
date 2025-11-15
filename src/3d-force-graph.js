@@ -252,6 +252,9 @@ export default Kapsule({
           state._dragControls = undefined;
         }
 
+        // Reset CSS3DSprite pointer events to auto before setting up drag controls
+        setCSS3DSpritePointerEvents(state.graphData.nodes, 'auto');
+
         if (state.enableNodeDrag && state.enablePointerInteraction && state.forceEngine === 'd3') { // Can't access node positions programmatically in ngraph
           const dragControls = state._dragControls = new ThreeDragControls(
             state.graphData.nodes.map(node => node.__threeObj).filter(obj => obj),
